@@ -1,5 +1,5 @@
 window.__PROYECCION__ = {
-  "generatedAt": "2026-12-24T13:06:11Z",
+  "generatedAt": "2026-12-24T19:44:54Z",
   "simulaciones": 20000,
   "seed": 2026,
   "partidos_pendientes": 0,
