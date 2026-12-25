@@ -1,5 +1,5 @@
 window.__EVOLUCION__ = {
-  "generado": "2026-12-25T04:18:38Z",
+  "generado": "2026-12-25T12:57:14Z",
   "total_partidos": 104,
   "partidos_jugados": 104,
   "participantes": [
