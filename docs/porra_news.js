@@ -1,5 +1,5 @@
 window.__PORRA_NEWS__ = {
-  "generado": "2026-12-26T18:35:39Z",
+  "generado": "2026-12-26T23:19:46Z",
   "partidos_jugados": 104,
   "noticias": [
     {
